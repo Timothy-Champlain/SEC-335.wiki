@@ -1,0 +1,1 @@
+`nslookup -vc 10.0.5.21 10.0.5.22` to find the hostname of that pesky server
