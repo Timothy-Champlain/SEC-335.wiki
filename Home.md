@@ -3,3 +3,5 @@
 ## Labs
 
 *[[SEC-335-Lab 2.1]] Host Discovery
+
+*[[SEC-335 Lab 4.1]] Exploiting cupcake
