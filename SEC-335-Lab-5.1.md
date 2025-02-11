@@ -1,1 +1,5 @@
 `nslookup -vc 10.0.5.21 10.0.5.22` to find the hostname of that pesky server
+
+cewl to get common words from the website
+
+`cat [file] | rsmangler --file - > [newfile]` to get mangled file of potential passwords
