@@ -1,4 +1,4 @@
-`nslookup -vc 10.0.5.21 10.0.5.22` to find the hostname of that pesky server
+`nslookup -vc 10.0.5.21 10.0.5.22` to find the hostname of that pesky server using the dns server (10.0.5.22)
 
 cewl to get common words from the website
 
